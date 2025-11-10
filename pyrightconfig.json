@@ -1,0 +1,8 @@
+{
+  "pythonVersion": "3.12",
+  "pythonPath": "./excuse-backend/venv/bin/python",
+  
+  "reportPrivateImportUsage": false,
+  "reportOptionalMemberAccess": false,
+  "reportGeneralTypeIssues": false
+}
